@@ -1,21 +1,29 @@
 ### Hola, soy Osi 👋
 
-Desarrollador web en **Mar del Plata, Argentina** 🇦🇷. Diseño y programo webs, tiendas online, menús QR, sistemas de gestión e integraciones con IA para negocios y marcas — de punta a punta, una sola persona.
+Desarrollador web full stack en **Mar del Plata, Argentina** 🇦🇷. Hago sistemas a medida para gastronomía, salones con turnos y marcas de ropa: los diseño, los programo y los mantengo yo.
 
 🌐 Portfolio: https://osiweb.com.ar
 
+**Código público**
+
+🥪 [Chegusan](https://github.com/osi-web/chegusan): demo de sanguchería con catálogo, carrito, pedido por WhatsApp y menú QR por sucursal. Next.js, React, TypeScript, Tailwind CSS y Leaflet · [Abrir demo](https://chegusan.vercel.app)
+
 **Proyectos en vivo**
 
-🛒 Precios Justos MDP — transparencia de precios de la canasta básica, con datos oficiales y PWA · https://preciosjustosmdp.com.ar
+✂️ [Tijera Club](https://tijera-club-demo.vercel.app/tijera-club): demo de turnos online, con recordatorio y cambios por link. Next.js, React y TypeScript
 
-🍽️ Brasa & Costa — demo de menú QR con pedido en vivo a la cocina + asistente de IA · https://brasaycosta.web.app
+🍽️ [Brasa & Costa](https://brasaycosta.web.app): demo de menú QR con pedidos en vivo a la cocina. JavaScript y Firebase
 
-🌊 La Feliz — portal ciudadano de Mar del Plata, con el mar y el clima en tiempo real · https://la-feliz-mdp.web.app
+👕 [Vereda](https://vereda-demo.web.app): demo de tienda de ropa con armador de outfits. JavaScript, Firebase y Leaflet
+
+🛒 [Precios Justos MDP](https://preciosjustosmdp.com.ar): compara la canasta básica entre supermercados de Mar del Plata. Astro y Firebase
+
+🌊 [La Feliz MDP](https://la-feliz-mdp.web.app): el mar y el clima de Mar del Plata, en tres idiomas. Astro, TypeScript y Leaflet
 
 **Con qué trabajo**
 
-HTML · CSS · JavaScript · Firebase · PWA · Next.js (aprendiendo)
+HTML y CSS · JavaScript y TypeScript · React y Next.js · Astro · Tailwind CSS · Supabase · Firebase · Mercado Pago · Integraciones con IA
 
 **Contacto**
 
-Por WhatsApp o mail desde el portfolio → https://osiweb.com.ar
+Por WhatsApp o mail desde https://osiweb.com.ar
